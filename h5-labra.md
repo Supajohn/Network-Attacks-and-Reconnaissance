@@ -70,11 +70,11 @@ h2 ping 10.0.0.1
 - Eli tässä lyhkäisyydessään siis hyökkääjä muodostaa paketin jonka lähettää, mutta siinä paketissa hyökkääjän ip-osoite on **väärennettynä**. Sitten kohdekoneessa paketti ei voi olla varma tämän lähettäjän henkilöllisyydessä.
 
 
-** TCP Session Hijacking** ajoin eri nodeissa h1, h2 ja h3 eri omat komentonsa ohjeiden mukaisesti.
+**TCP Session Hijacking** Ajoin omissa nodeissa h1, h2 ja h3 eri omat komentonsa ohjeiden mukaisesti.
 - Tässä seurasin kyllä ohjeita mutta en oikein saanut selvää.
 <img width="1255" height="502" alt="image" src="https://github.com/user-attachments/assets/064e1121-8aa5-4b68-a807-3e622e2a6a76" />
 
-- Ajoin jokaisen nodessa omat komentonsa mutta se ei tuottanut mitään. Joten jäin hieman hämmentyneeksi tämän tehtävän suhteen.
+- Ajoin jokaisen nodessa omat komentonsa mutta se ei tuottanut mitään. Joten jäin hieman hämmentyneeksi tämän tehtävän suhteen. Eli en saanut suoritettua tehtävää onnistuneesti.
 
 
 ## c) Hakemistossa 02-SDN-DDos_Simulation tryout-kansiossa on työkalut, jotta voit ajaa TCP SYN-Flood-hyökkäyksen turvallisesti. Kirjoita, miten ajoit hyökkäyksen ja miten kyseinen hyökkäys toimii.
@@ -106,6 +106,7 @@ h1 hping3 -S -p 8080 -c 100 10.10.X.X
 - Tuossa siis **-S** on TCP-SYN flag, porttina 8080, **-c** argumentilla voidaan valita paljonko paketteja niin otin 100. Sitten kohde ip-osoite.
 - Toki nyt ei tuolla 100 paketilla se host palvelin kaatunut mutta tämä oli hyvä kokeilla.
 
+- Oli ehkä hieman yksinkertaisempi toteutus tämä ja ei niinkään hyödynnetty tryout kansion työkaluja. Samalla ei myöskään niin onnistunut omasta mielestäni mutta idea ja ajatus tuli hieman selvemmäksi itselleni.
 
 # Lähteet
 
