@@ -53,3 +53,13 @@ sudo airodump-ng wlan0mon -w ~/wifi/scan --manufacturer --wps --band abg
 - wifilab challenge antaa kyllä oikean tuloksen siitä.
 
 <img width="371" height="115" alt="{96D14BA7-000F-4FFA-B1FE-7D6632A75CE9}" src="https://github.com/user-attachments/assets/f50701bd-1bf8-4ac7-b95f-6637f5aca09c" />
+
+
+
+# lähteet
+
+- https://r4ulcl.com/posts/walkthrough-wifichallenge-lab-2.0/#01-what-is-the-channel-that-the-wifi-global-access-point-ap-is-currently-using / Wifichallenge walkthrough
+- https://lab.wifichallenge.com/challenges - wifichallenges
+- https://www.aircrack-ng.org/doku.php?id=airmon-ng - airmon-ng komento guide
+- https://www.aircrack-ng.org/doku.php?id=airodump-ng - airodump-ng komento guide
+- https://www.aircrack-ng.org/doku.php?id=tutorial - aircract tutorials & guide
