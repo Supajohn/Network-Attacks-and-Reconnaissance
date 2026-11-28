@@ -56,9 +56,17 @@ sudo airodump-ng wlan0mon -w ~/wifi/scan --manufacturer --wps --band abg
 <img width="371" height="115" alt="{96D14BA7-000F-4FFA-B1FE-7D6632A75CE9}" src="https://github.com/user-attachments/assets/f50701bd-1bf8-4ac7-b95f-6637f5aca09c" />
 
 
+## b) Mitä opit ja mitkä asia yllättivät sinut?
+
+- Tässä itseasiassa oli itselleni monta uutta asiaa. Uudet työkalut joita hyödynsin tehtävässä olivat aikalailla suoraviivaisia mutta tehokkaita. Ei siinä muuta paljon tietoa tarvinnut kun pystyi vaan komentoriviltä heti alkaa suorittamaan.
+- Ehkä eniten itseäni yllättävin osuus oli kuinka paljon informaatiota tuolta sai pelkästään noilla annetuilla työkaluilla. Hieman jopa pelottavaakin jo. Ainakin itselleni nämä tehtävät opettivat jo todella paljon. Se vielä että olivat labrasta vasta ensimmäiset neljä tehtävää, niin hieman pelottaa mitä muuta oppii noista vaikeammista tehtävistä.
+- Jatkan ehdottomasti omalla ajallani näiden tehtävien tekoa. Tämä antoi kivan pohjustuksen aircrack hommille ja on todella kiinnostava!
+
+## c) Miten suhtautumisesi WLANin turvallisuuteen muuttui sen jälkeen kun teit harjoitukset?
+- Rehellisesti hieman jopa pelottaa. Tässä huomasi, että muutamalla perus työkalulla komentoriviltä sai jo paljon tietoa irti ja vieläpä ettei ollut verkossa yhteydessä. Joten hyvä ainakin nyt käydä varmistamassa oma WLAN turvallisuus ohjelmistopäivityksillä yms. viimeistään tämän tehtävän jälkeen. Olen kuitenkin sen verran pitänyt huolta, että esim: laitteistot verkkopuolella pysyisi kodissa aika ajantasalla. Ettei vanhoja reititinä käytettäisiin vaan juuri just esim. Wi-Fi 7 standard tai vastaavaa. 
+
 
 # lähteet
-
 - https://r4ulcl.com/posts/walkthrough-wifichallenge-lab-2.0/#01-what-is-the-channel-that-the-wifi-global-access-point-ap-is-currently-using / Wifichallenge walkthrough
 - https://lab.wifichallenge.com/challenges - wifichallenges
 - https://www.aircrack-ng.org/doku.php?id=airmon-ng - airmon-ng komento guide
