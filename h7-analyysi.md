@@ -2,12 +2,12 @@
 
 ## x) Luntti. Tee tiivistelmä, "cheatsheet" kurssin alueesta.
 
-1. Radioliikenne WebSDR
+## 1. Radioliikenne WebSDR
 
 WebSDR : vastaanota ja kuuntele eri radiotaajuuksia selaimella. AM/FM/LSB hyödynnettynä valitaan signaaliin sopivin vastaanottotapa. Eli AM = amplitudimodulaatio, FM = taajuusmodulaatio, LSB = alempi sivukaista (heikot signaalit, amatööriradio).
 
 
-2. Verkkoliikenne ja Wireshark
+## 2. Verkkoliikenne ja Wireshark
 
 Verkkotietojen tarkastelu komentoja Linuxissa:
    
@@ -32,7 +32,7 @@ udp - UDP-liikenne dns
 DNS - liikenne
 tls - TLS-liikenne
 
-3. Radiosignaalien analysointia, rtl_433 ja URH
+## 3. Radiosignaalien analysointia, rtl_433 ja URH
 
 - rtl_433 = Vastaanota ja tunnista radiolaitteiden lähettämiä signaaleja
 - URH = Universal Radio Hacker, analysoi ja demoduloi radiosignaaleja
@@ -47,7 +47,7 @@ Signaalin analysoinnin vaiheita:
 4. Demoduloi signaali
 5. Tutki raaka bittijonoa
 
-4. RFID ja NFC
+## 4. RFID ja NFC
 
 - RFID on radiotaajuuksiin perustuva tunnistustekniikka, jolla voi tunnistaa ja lukea tunnisteita langattomasti.
 - NFC on lyhyen kantaman langaton tiedonsiirtotekniikka. NFC on siis RFID:n alaluokka. RFID ja NFC on käytössä mm: Maksukortit, kulkukortit, eri avaimet.
@@ -67,7 +67,7 @@ Vastaus APDU voi sisältää palautettua dataa ja kaksi tilakoodia:
 **SW1** = vastauksen ensimmäinen tilakooditavu.
 **SW2** = Vastauksen toinen tilakooditavu.
 
-5.  ARP, ICMP ja TCP hyökkäyksiä
+## 5.  ARP, ICMP ja TCP hyökkäyksiä
 
 **ARP poisoning**
 - ARP selvittää IP-osoitetta vastaavan MAC-osoitteen. ARP poisoningissa vääristetään väärennetyillä ARP-viesteillä laitteen ARP-välimuistia. Liikennettä voidaan ohjata hyökkääjän koneelle. Wiresharkissa pystyy tarkastella epäilyttäviä ARP-vastauksia sekä IP ja MAC osoitteiden vastaavuuksia.
@@ -82,7 +82,7 @@ Vastaus APDU voi sisältää palautettua dataa ja kaksi tilakoodia:
 - Hyökkääjä lähettää suuren määrän SYN-pyyntöjä. Palvelin vastaa SYN-ACK paketeilla, mutta hyökkääjä ei viimeistele yhteyden muodostamista ACK paketilla. Palvelimelle jää puoliavoimia yhteyksiäOikeat käyttäjät eivät välttämättä saa yhteyttä, koska palvelimen resurssit tai yhteysjonot ovat täynnä.
 
 
-6. WiFi  
+## 6. WiFi  
 
 - WifiChallenges hyödyntämiäni komentoja.
 ````
