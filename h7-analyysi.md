@@ -99,3 +99,22 @@ Hidden SSID = Verkon nimeä ei näy tavallisissa beacon viesteissä.
 
 ## a) Analysoi signaali. Etsi verkosta, tuota tai nauhoita esimerkkisignaali.
 
+- Katselin hieman wiresharkin Sample osiota josta löysin signaalin jota analysoida. Löysin tällaisen FTP tiedoston wiresharkiin analysoitavaksi.
+
+<img width="560" height="43" alt="image" src="https://github.com/user-attachments/assets/9116db12-1305-49d5-9037-2555987ef2bb" />
+
+- Lataan tiedoston ja avaan sen wiresharkilla, että pääsen analysoimaan paketteja.
+
+<img width="1532" height="866" alt="image" src="https://github.com/user-attachments/assets/cc8758c5-5820-4e82-864d-37fe45ca6baf" />
+
+- Wiresharkin saatuani auki, käyn lävitse ja laitoin filtteriksi FTP. Koitin myös FTP-data filtteriä mutta se ei antanut tuloksia.
+- Simppelisti siis kuvasta pystyy päättelemään, että se on anonyymi istunto ja kohde palvelimen osoite on "6bone.informatik.uni-leipzig.de".
+- FTP on siis salaamaton protokolla. Tästä syystäkin kuvasta näkee siis selkokielinä kirjautuminen ja komennot. Tämä on siis tietoturvariski.
+- Sitten vielä Follow - TCP Stream näytti koko keskustelun yhtenä luettavana tekstinä.
+
+## Lähteet
+
+- Tehtävänanto - https://terokarvinen.com/verkkoon-tunkeutuminen-ja-tiedustelu/
+- Esimerkki Sample - https://wiki.wireshark.org/SampleCaptures
+- FTP tietoja - https://www.geeksforgeeks.org/computer-networks/file-transfer-protocol-ftp-in-application-layer/
+- Wiresharkin käytön guide - https://www.youtube.com/watch?v=NdTu3bDTBbo
