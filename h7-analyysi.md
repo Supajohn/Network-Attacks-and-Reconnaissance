@@ -91,3 +91,11 @@ airodump-ng = Tarkkailee langattomia verkkoja ja liikennettä
 mdk4 = Testaa WLAN-verkkoa ja lähettää erilaisia kehyksiä
 hping3 = generoi paketteja jotka voi lähettää kohde palvelimelle
 ````
+Sitten vielä käytännön termejä wifistä :
+BSSID = Tukiaseman MAC-osoite.
+ESSID = Langattoman verkon nimi.
+Channel = Kanava, jolla WLAN toimii.
+Hidden SSID = Verkon nimeä ei näy tavallisissa beacon viesteissä.
+
+## a) Analysoi signaali. Etsi verkosta, tuota tai nauhoita esimerkkisignaali.
+
